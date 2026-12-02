@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="tr-tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Onur Blog - Kişisel Gelişim ve Yaşam Tarzı</title>
+    <meta name="description" content="Kişisel gelişim, teknoloji ve yaşam tarzı ile ilgili güncel blog yazıları. Onur'un hikayelerini keşfedin." />
+    <meta name="keywords" content="Onur Blog, blogging" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Onur Blog - Kişisel Gelişim ve Yaşam Tarzı" />
+    <meta property="og:description" content="Kişisel gelişim, teknoloji ve yaşam tarzı ile ilgili güncel blog yazıları. Onur'un hikayelerini keşfedin." />
+    <meta property="og:url" content="https://my-custom-test-org.github.io/onurkudrt-onur-blog-multi-page/" />
+    <link rel="canonical" href="https://my-custom-test-org.github.io/onurkudrt-onur-blog-multi-page/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Onur Blog - Kişisel Gelişim ve Yaşam Tarzı" />
+    <meta name="twitter:description" content="Kişisel gelişim, teknoloji ve yaşam tarzı ile ilgili güncel blog yazıları. Onur'un hikayelerini keşfedin." />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Onur Blog","description":"Kişisel gelişim, teknoloji ve yaşam tarzı ile ilgili güncel blog yazıları. Onur'un hikayelerini keşfedin.","url":"https://my-custom-test-org.github.io/onurkudrt-onur-blog-multi-page/","telephone":"+90 532 XX XX XX","email":"onur.blog@email.com"}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+:root {
+    --primary: #1a1a1a;
+    --secondary: #263D32;
+    --bg: #ffffff;
+    --surface: #19211E;
+    --text: #333333;
+    --muted: #B8B4A8;
+    --border: rgba(196, 163, 109, 0.24);
+    --btn-text: #111614;
+    --radius: 4px;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: var(--font-body);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+.container { width: min(1140px, 92%); margin: 0 auto; }
+.narrow { max-width: 780px; }
+h1, h2, h3 { font-family: var(--font-heading); line-height: 1.18; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.1rem, 4.8vw, 3.8rem); margin-bottom: 18px; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin-bottom: 12px; }
+h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.lead { font-size: 1.12rem; color: var(--muted); max-width: 60ch; margin-bottom: 28px; }
+.lead-sm { font-size: 1.02rem; color: var(--muted); margin-bottom: 22px; }
+.muted { color: var(--muted); font-size: 0.95rem; }
+.eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--primary);
+    margin-bottom: 14px;
+}
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 20px; }
+.brand { font-family: var(--font-heading); font-weight: 700; font-size: 1.25rem; text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: 24px; }
+.nav-links a { text-decoration: none; font-size: 0.94rem; font-weight: 500; }
+.nav-toggle { display: none; background: transparent; border: 1px solid var(--border); color: var(--text); padding: 6px 12px; border-radius: var(--radius); font-size: 1.2rem; cursor: pointer; }
+.section { padding: 88px 0; }
+.section-surface { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.section-head { text-align: center; max-width: 660px; margin: 0 auto 44px; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: center; }
+.hero-centered { text-align: center; max-width: 820px; }
+.hero-centered .lead { margin-left: auto; margin-right: auto; }
+.hero-centered .cta-row { justify-content: center; }
+.hero-media img, .about-media img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); object-fit: cover; max-height: 520px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 13px 24px; border-radius: var(--radius); font-weight: 600; font-size: 0.95rem;
+    text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: opacity 0.15s ease, transform 0.15s ease;
+}
+.btn:hover { opacity: 0.92; transform: translateY(-1px); }
+.btn-sm { padding: 9px 16px; font-size: 0.88rem; }
+.btn-block { width: 100%; }
+.btn-primary { background: var(--primary); color: var(--btn-text); }
+.btn-outline { background: transparent; border-color: var(--border); color: var(--text); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.split-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px;
+}
+.section-surface .card { background: var(--bg); }
+.card-featured { border-color: var(--primary); box-shadow: 0 12px 32px rgba(0,0,0,0.14); }
+.gallery-card { padding: 0; overflow: hidden; }
+.card-img { width: 100%; height: 220px; object-fit: cover; }
+.card-body { padding: 20px; }
+.card-title-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.tag { display: inline-block; font-size: 0.74rem; font-weight: 700; color: var(--primary); margin-bottom: 8px; text-transform: uppercase; }
+.item-price { font-weight: 700; color: var(--primary); margin-top: 10px; }
+.price-big { font-size: 2rem; font-weight: 800; margin: 12px 0; color: var(--primary); }
+.feature-list { list-style: none; margin: 16px 0 24px; display: flex; flex-direction: column; gap: 8px; }
+.feature-list li::before { content: '✓ '; color: var(--primary); font-weight: 700; }
+.stats-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 16px; margin-top: 24px; }
+.stat strong { display: block; font-size: 1.7rem; color: var(--primary); }
+.stat span { font-size: 0.86rem; color: var(--muted); }
+.quote-card p { font-size: 1rem; margin-bottom: 16px; }
+.quote-card footer { font-size: 0.88rem; color: var(--muted); }
+.faq-list { display: flex; flex-direction: column; gap: 12px; }
+.faq-item summary { font-weight: 600; cursor: pointer; }
+.faq-item p { margin-top: 12px; }
+.contact-list { list-style: none; margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 6px; }
+.field input, .field textarea {
+    width: 100%; padding: 11px 13px; border-radius: var(--radius);
+    border: 1px solid var(--border); background: var(--bg); color: var(--text); font: inherit;
+}
+.form-feedback { margin-top: 12px; font-size: 0.9rem; font-weight: 600; }
+.site-footer { border-top: 1px solid var(--border); padding: 28px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.wa-float {
+    position: fixed; right: 20px; bottom: 20px; z-index: 40;
+    background: #25D366; color: #FFFFFF; text-decoration: none;
+    padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 0.9rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+}
+@media (max-width: 860px) {
+    .hero-grid, .grid-3, .split-2 { grid-template-columns: 1fr; }
+    .nav-toggle { display: inline-flex; }
+    .nav-links {
+        display: none; position: absolute; top: 70px; left: 0; right: 0;
+        flex-direction: column; padding: 20px; background: var(--bg); border-bottom: 1px solid var(--border);
+    }
+    .nav-links.open { display: flex; }
+}</style>
+</head>
+<body>
+
+<header class="site-nav" data-section-id="nav-main" data-section-type="navigation">
+    <div class="container nav-inner">
+        <a class="brand" href="#top">Onur Blog</a>
+        <button class="nav-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false">&#9776;</button>
+        <nav class="nav-links" aria-label="Ana gezinme">
+            <a href="#services">Hizmetler</a><a href="#about">Hakkımızda</a><a href="#contact">İletişim</a>
+            <a class="btn btn-primary btn-sm" href="#contact" data-track="cta_click">İletişime Geç</a>
+        </nav>
+    </div>
+</header>
+
+<section id="top" class="section hero hero-centered" data-section-id="" data-section-type="hero">
+    <div class="container hero-centered">
+        <div class="hero-copy">
+            <span class="eyebrow">blogging</span>
+            <h1>Onur Blog</h1>
+            <p class="lead">Kişisel gelişim ve yaşam tarzı hikayeleri</p>
+            <div class="cta-row">
+                <a class="btn btn-primary" href="#contact" data-track="cta_click">Hemen İletişime Geç</a>
+                
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<section id="about" class="section" data-section-id="" data-section-type="about">
+    <div class="container narrow">
+        <div>
+            
+            <h2>Hakkımda</h2>
+            <p class="lead-sm"></p>
+            
+        </div>
+        
+    </div>
+</section>
+
+<section id="contact" class="section" data-section-id="" data-section-type="contact">
+    <div class="container split-2">
+        <div>
+            <h2>İletişim</h2>
+            <p class="muted">Sorularınız veya randevu talepleriniz için bize ulaşın.</p>
+            <ul class="contact-list">
+                <li><strong>Telefon:</strong> <a href="tel:+90 532 XX XX XX">+90 532 XX XX XX</a></li>
+                <li><strong>E-posta:</strong> <a href="mailto:onur.blog@email.com">onur.blog@email.com</a></li>
+                
+                
+            </ul>
+            <div class="cta-row" style="margin-top:18px;">
+                <a class="btn btn-primary" href="https://wa.me/90532" target="_blank" rel="noopener" data-track="whatsapp_click">WhatsApp ile Yaz</a>
+                
+            </div>
+        </div>
+        <form class="card contact-form" id="luma-contact-form" novalidate>
+            <div class="field">
+                <label for="cf-name">Ad Soyad *</label>
+                <input id="cf-name" name="senderName" type="text" required placeholder="Adınız Soyadınız" />
+            </div>
+            <div class="field">
+                <label for="cf-phone">Telefon veya E-posta</label>
+                <input id="cf-phone" name="senderPhone" type="text" placeholder="05xx xxx xx xx" />
+            </div>
+            <div class="field">
+                <label for="cf-message">Mesajınız *</label>
+                <textarea id="cf-message" name="message" rows="4" required placeholder="Nasıl yardımcı olabiliriz?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Mesaj Gönder</button>
+            <p id="cf-status" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+<footer class="site-footer" data-section-id="footer-main" data-section-type="footer">
+    <div class="container footer-inner">
+        <strong>Onur Blog</strong>
+        <span class="muted">&copy; 2026 Onur Blog. Tüm hakları saklıdır.</span>
+    </div>
+</footer>
+<a class="wa-float" href="https://wa.me/90532" target="_blank" rel="noopener" data-track="whatsapp_click">WhatsApp</a>
+<script>
+(function () {
+    var toggle = document.querySelector('.nav-toggle');
+    var nav = document.querySelector('.nav-links');
+    if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+            var open = nav.classList.toggle('open');
+            toggle.setAttribute('aria-expanded', String(open));
+        });
+    }
+
+    var eventsUrl = "http://localhost:8080/api/sites/6cf9d768-d40b-4a3a-af28-2ae157805a49/events";
+    function track(eventType) {
+        if (!eventsUrl) return;
+        try {
+            fetch(eventsUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ eventType: eventType, pagePath: location.pathname, referrer: document.referrer || '' }),
+                keepalive: true
+            }).catch(function () {});
+        } catch (e) {}
+    }
+    track('pageview');
+    document.querySelectorAll('[data-track]').forEach(function (el) {
+        el.addEventListener('click', function () { track(el.getAttribute('data-track')); });
+    });
+
+    var form = document.getElementById('luma-contact-form');
+    var statusEl = document.getElementById('cf-status');
+    var leadsUrl = "http://localhost:8080/api/sites/6cf9d768-d40b-4a3a-af28-2ae157805a49/leads";
+    if (form && statusEl) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var payload = {
+                senderName: (form.senderName && form.senderName.value || '').trim(),
+                senderPhone: (form.senderPhone && form.senderPhone.value || '').trim(),
+                message: (form.message && form.message.value || '').trim(),
+                sourcePage: location.href
+            };
+            if (!payload.senderName || !payload.message) {
+                statusEl.textContent = 'Lütfen adınızı ve mesajınızı doldurun.';
+                return;
+            }
+            if (!leadsUrl) {
+                statusEl.textContent = 'Önizleme modu: Siteniz yayınlandığında form mesajları doğrudan panelinize düşecektir.';
+                return;
+            }
+            statusEl.textContent = 'Gönderiliyor...';
+            fetch(leadsUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+              .then(function (res) {
+                  if (!res.ok) {
+                      statusEl.textContent = res.d.error || 'Gönderilemedi.';
+                      return;
+                  }
+                  track('form_submit');
+                  statusEl.textContent = 'Mesajınız alındı! En kısa sürede dönüş yapılacaktır.';
+                  form.reset();
+              })
+              .catch(function () { statusEl.textContent = 'Bağlantı hatası. Lütfen tekrar deneyin.'; });
+        });
+    }
+})();</script>
+</body>
+</html>
