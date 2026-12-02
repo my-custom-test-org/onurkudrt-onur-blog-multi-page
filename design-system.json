@@ -1,0 +1,24 @@
+{
+  "label": "Lüks & Editoryal",
+  "style": "luxury-editorial",
+  "colors": {
+    "text": "#333333",
+    "muted": "#B8B4A8",
+    "border": "rgba(196, 163, 109, 0.24)",
+    "primary": "#1a1a1a",
+    "surface": "#19211E",
+    "secondary": "#263D32",
+    "background": "#ffffff",
+    "buttonText": "#111614"
+  },
+  "layout": "editorial",
+  "spacing": "generous",
+  "animation": "subtle",
+  "typography": {
+    "body": "Inter",
+    "heading": "Playfair Display",
+    "googleFonts": "Playfair+Display:wght@500;700&family=Inter:wght@400;500;600"
+  },
+  "description": "Koyu zümrüt/kömür tonları, sıcak altın vurgular ve serif başlıklar (restoran, butik otel, mücevher).",
+  "borderRadius": "4px"
+}
