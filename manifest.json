@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Onur Blog - Kişisel Gelişim ve Yaşam Tarzı",
+    "keywords": [],
+    "description": "Kişisel gelişim, teknoloji ve yaşam tarzı ile ilgili güncel blog yazıları. Onur'un hikayelerini keşfedin."
+  },
+  "pages": [
+    "home"
+  ],
+  "contact": {
+    "email": "onur.blog@email.com",
+    "hours": "",
+    "phone": "+90 532 XX XX XX",
+    "mapUrl": "",
+    "address": "",
+    "whatsapp": "+90 532 XX XX XX",
+    "instagram": ""
+  },
+  "business": {
+    "name": "Onur Blog",
+    "tone": "profesyonel, samimi",
+    "logoUrl": null,
+    "tagline": "Kişisel gelişim ve yaşam tarzı hikayeleri",
+    "industry": "blogging",
+    "language": "tr-TR"
+  },
+  "features": [
+    "contact-form",
+    "seo"
+  ],
+  "preferences": {
+    "style": "minimal-modern",
+    "animations": true
+  },
+  "protectedSections": []
+}
